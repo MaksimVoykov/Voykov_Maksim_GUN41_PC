@@ -1,0 +1,14 @@
+D:\Проекты\Arrays\Arrays\bin\Debug\net8.0\Arrays.exe
+D:\Проекты\Arrays\Arrays\bin\Debug\net8.0\Arrays.deps.json
+D:\Проекты\Arrays\Arrays\bin\Debug\net8.0\Arrays.runtimeconfig.json
+D:\Проекты\Arrays\Arrays\bin\Debug\net8.0\Arrays.dll
+D:\Проекты\Arrays\Arrays\bin\Debug\net8.0\Arrays.pdb
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.GeneratedMSBuildEditorConfig.editorconfig
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.AssemblyInfoInputs.cache
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.AssemblyInfo.cs
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.csproj.CoreCompileInputs.cache
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.dll
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\refint\Arrays.dll
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.pdb
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\Arrays.genruntimeconfig.cache
+D:\Проекты\Arrays\Arrays\obj\Debug\net8.0\ref\Arrays.dll
