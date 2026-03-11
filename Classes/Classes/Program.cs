@@ -1,19 +1,41 @@
 ﻿namespace Classes
 {
-    using Classes.GetRealHealth;
     public class Unit
     {
-        public string name;
-        private float healh;
-        public int damage;
-        public float armor;
-     
-        public Unit(string n, float h, int d, float a) 
+        private float _health;
+        private int _damage;
+        private float _armor;
+
+        public string Name {  get; }
+
+        public float Health => _health;
+
+        public int Damage { get { return _damage; } set { _damage = 5; } }
+
+        public float Armor { get { return _armor; } set { _armor = 0.6f; } }
+
+        public Unit() : this(name:"Unknown Unit")
+        {  
+        }
+
+        public Unit(string name) 
         { 
-            name = "Unknown Unit"; 
-            healt = h;
-            damage = 5;
-            armor = 0.6f;
+            Name = name; 
+           
+        }
+
+        public float RealHealth()
+        { 
+            return Health * (1 + Armor); 
+        }
+
+        public bool SetDamage(int value)
+        {
+                if (Health - value * Armor <= 0f)
+                {
+                    return true;
+                }
+                else return false;
         }
     }
 }
