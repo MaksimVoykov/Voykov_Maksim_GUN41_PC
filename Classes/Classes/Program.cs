@@ -7,19 +7,19 @@
         public string Name {  get; }
 
         public float Health => _health;
-
-        public int Damage { get ; }
+      
+        public Interval Damage { get; }
 
         public float Armor { get ; }
 
-        public Unit() : this(name:"Unknown Unit")
+        public Unit() : this("Unknown Unit", 0, 100)
         {  
         }
 
-        public Unit(string name) 
+        public Unit(string name, int minDamage, int maxDamage)
         { 
             Name = name;
-            Damage = 5;
+            Damage = new Interval(minDamage, maxDamage);
             Armor = 0.6f;
         }
 
@@ -42,19 +42,19 @@
     {
         public string Name { get; }
 
-        private int MinDamage { get; set; }
-
-        private int MaxDamage { get; set; }
+        public Interval Damage { get; }
 
         public float Durability { get; }
 
-        public Weapon(string name)
+        public Weapon(string name, int minDamage, int maxDamage)
+
         {
             Name = name;
             Durability = 1f;
+            Damage = new Interval(minDamage, maxDamage);
         }
 
-        public Weapon(string name, int minDamage, int maxDamage) : this(name)
+        public Weapon(int minDamage, int maxDamage)
         {
             SetDamageParams(minDamage, maxDamage);
         }
@@ -81,12 +81,6 @@
                 maxDamage = 10;
             }
         }
-       
-        public int GetDamage()
-        {
-            return (MinDamage + MaxDamage) / 2;
-        }
-
     }
 
     public struct Interval
@@ -152,18 +146,18 @@
             Room[] room = new Room[]
             {
                 new Room(
-                new Unit("Unit 1"),
-                new Weapon("Weapon 1")
+                new Unit("Unit 1", 0, 100),
+                new Weapon("Weapon 1", 1, 10)
                 ),
 
                 new Room(
-                new Unit("Unit 2"),
-                new Weapon("Weapon 2")
+                new Unit("Unit 2", 0, 150),
+                new Weapon("Weapon 2", 5, 15)
                 ),
 
                 new Room(
-                new Unit("Unit 3"),
-                new Weapon("Weapon 3")
+                new Unit("Unit 3", 0, 200),
+                new Weapon("Weapon 3", 10, 20)
                 ),
             };
         }
@@ -178,6 +172,15 @@
                 Console.WriteLine("Weapon of room" +room.Weapon);
                 Console.WriteLine("—");
             }
+        }
+    }
+
+    class Program
+    {
+        static void Main()
+        {
+            Dungeon dungeon = new Dungeon();
+            dungeon.ShowRooms();
         }
     }
 }
