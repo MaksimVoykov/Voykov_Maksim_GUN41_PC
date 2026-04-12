@@ -1,0 +1,5 @@
+D:\Проекты\Collections\Collections\obj\Debug\net8.0\Collections.GeneratedMSBuildEditorConfig.editorconfig
+D:\Проекты\Collections\Collections\obj\Debug\net8.0\Collections.AssemblyInfoInputs.cache
+D:\Проекты\Collections\Collections\obj\Debug\net8.0\Collections.AssemblyInfo.cs
+D:\Проекты\Collections\Collections\obj\Debug\net8.0\Collections.csproj.CoreCompileInputs.cache
+D:\Проекты\Collections\Collections\obj\Debug\net8.0\Collections.sourcelink.json
