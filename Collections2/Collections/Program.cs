@@ -86,7 +86,7 @@
                     {
                      Console.WriteLine("Task 2. Type '-exit' to quit.");
 
-                        var dict = new Dictionary<string, int>();
+                        var dict = new Dictionary<int>();
 
                         Console.Write("Enter count 3-6");
                         var count = Console.ReadLine();
@@ -99,9 +99,9 @@
                             return;
                         }
 
-                        for (int i = 0; i < count; i++)
+                        for (int i = 2; i <= count; i++)
                         {
-                            Console.Write($"Enter element {i + 1}:");
+                            Console.Write($"Enter element {i}:");
                             int value = Console.ReadLine();
                             dict.Add(value);
                         }
