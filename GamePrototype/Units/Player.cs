@@ -75,5 +75,14 @@ namespace GamePrototype.Units
             }
             return builder.ToString();
         }
+
+        public void UseGrindstone(Weapon weapon, Grindstone grindstone)
+        {
+            if (weapon != null)
+            {
+                weapon.Repair();
+            }
+            return grindstone.TryRemove();
+        }
     }
 }

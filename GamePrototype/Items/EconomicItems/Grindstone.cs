@@ -10,14 +10,5 @@ namespace GamePrototype.Items.EconomicItems
         public Grindstone(string name) : base(name)
         {
         }
-
-        public void UseGrindstone(Weapon weapon, Item item)
-        {
-            if (weapon != null)
-            {
-                weapon.Repair();
-            }
-            return item.TryRemove();
-        }
     }
 }
