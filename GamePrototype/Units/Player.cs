@@ -46,7 +46,7 @@ namespace GamePrototype.Units
 
                     if (choice == "Yes")
                     {
-                        equipItem.Slot = equipItem;
+                        //equipItem.Slot = equipItem;
                         Console.WriteLine($"{equipItem.Name} equipped");
                     }    
                     else

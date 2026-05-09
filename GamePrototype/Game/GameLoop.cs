@@ -2,6 +2,7 @@
 using GamePrototype.Dungeon;
 using GamePrototype.Units;
 using GamePrototype.Utils;
+using System.Xml.Linq;
 
 namespace GamePrototype.Game
 {
@@ -26,16 +27,18 @@ namespace GamePrototype.Game
             Console.WriteLine("Welcome, player!");
             Console.WriteLine("Select difficulty: easy/hard");
             string answer = Console.ReadLine();
-            if (answer == "easy")
+            switch (answer)
             {
-                _dungeon = DungeonBuilder.BuildDungeon();
-                _player = UnitFactoryDemo.CreatePlayer(Console.ReadLine());
+                case "easy":
+                    _dungeon = DungeonBuilder.BuildDungeon();
+                    _player = UnitFactoryDemo.CreatePlayer(Console.ReadLine());
+                    break;
+                case "hard":
+                    _dungeon = HardDungeonBuilder.HardBuildDungeon();
+                    _player = UnitFactoryHard.CreatePlayer(Console.ReadLine());
+                    break;
             }
-            else
-            {
-                _dungeon = HardDungeonBuilder.HardBuildDungeon();
-                _player = UnitFactoryHard.CreatePlayer(Console.ReadLine());
-            }
+        
             Console.WriteLine("Enter your name");
             Console.WriteLine($"Hello {_player.Name}");
         }
