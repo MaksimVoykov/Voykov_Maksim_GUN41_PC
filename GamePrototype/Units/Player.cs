@@ -39,10 +39,22 @@ namespace GamePrototype.Units
         {
             if (item is EquipItem equipItem && _equipment.TryAdd(equipItem.Slot, equipItem)) 
             {
-                // Item was equipped
+                if (_equipment.TryGetValue(equipItem.Slot, out var oldItem))
+                {
+                    Console.WriteLine($"Replace {oldItem.Name} with {equipItem.Name}? Yes/No");
+                    string choice = Console.ReadLine();
+
+                    if (choice == "Yes")
+                    {
+                        equipItem.Slot = equipItem;
+                        Console.WriteLine($"{equipItem.Name} equipped");
+                    }    
+                    else
+                        base.AddItemToInventory(item);
+                }
                 return;
             }
-            base.AddItemToInventory(item);
+           
         }
 
         private void UseEconomicItem(EconomicItem economicItem)
@@ -51,6 +63,14 @@ namespace GamePrototype.Units
             {
                 Health += healthPotion.HealthRestore;
             }
+            if (economicItem is Grindstone grindstone)
+            {
+                if (  _equipment.TryGetValue(EquipSlot.Weapon, out var item) && item is Weapon weapon)
+                {
+                    weapon.Repair(1);
+                }
+            }
+                
         }
 
         protected override uint CalculateAppliedDamage(uint damage)
@@ -74,15 +94,6 @@ namespace GamePrototype.Units
                 builder.AppendLine($"[{items[i].Name}] : {items[i].Amount}");
             }
             return builder.ToString();
-        }
-
-        public void UseGrindstone(Weapon weapon, Grindstone grindstone)
-        {
-            if (weapon != null)
-            {
-                weapon.Repair();
-            }
-            return grindstone.TryRemove();
         }
     }
 }

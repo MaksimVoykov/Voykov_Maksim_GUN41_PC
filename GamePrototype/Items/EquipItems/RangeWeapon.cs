@@ -2,11 +2,11 @@
 
 namespace GamePrototype.Items.EquipItems
 {
-    internal class RangeWeapon
+    public sealed class RangeWeapon : EquipItem
     {
-        public RangeWeapon(uint defence, uint durability, string name) : base(durability, name) => Defence = defence;
+        public RangeWeapon(uint damage, uint durability, string name) : base(durability, name) => Damage = damage;
 
-        public uint Defence { get; }
+        public uint Damage { get; }
 
         public override EquipSlot Slot => EquipSlot.RangeWeapon;
     }

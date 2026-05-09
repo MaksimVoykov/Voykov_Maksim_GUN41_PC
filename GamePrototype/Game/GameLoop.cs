@@ -10,12 +10,6 @@ namespace GamePrototype.Game
         private Unit _player;
         private DungeonRoom _dungeon;
         private readonly CombatManager _combatManager = new CombatManager();
-        private readonly Difficulty _difficulty;
-
-        public GameLoop(Difficulty difficulty)
-        {
-            _difficulty = difficulty;
-        }
 
         public void StartGame() 
         {
@@ -30,9 +24,19 @@ namespace GamePrototype.Game
         private void Initialize()
         {
             Console.WriteLine("Welcome, player!");
-            _dungeon = DungeonBuilder.BuildDungeon();
+            Console.WriteLine("Select difficulty: easy/hard");
+            string answer = Console.ReadLine();
+            if (answer == "easy")
+            {
+                _dungeon = DungeonBuilder.BuildDungeon();
+                _player = UnitFactoryDemo.CreatePlayer(Console.ReadLine());
+            }
+            else
+            {
+                _dungeon = HardDungeonBuilder.HardBuildDungeon();
+                _player = UnitFactoryHard.CreatePlayer(Console.ReadLine());
+            }
             Console.WriteLine("Enter your name");
-            _player = UnitFactoryDemo.CreatePlayer(Console.ReadLine());
             Console.WriteLine($"Hello {_player.Name}");
         }
 
