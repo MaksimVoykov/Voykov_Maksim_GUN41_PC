@@ -1,0 +1,249 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\saveloadservice\\filesystemsaveloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\saveloadservice\\filesystemsaveloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\saveloadservice\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\saveloadservice\\igame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\saveloadservice\\saveloadserviceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\saveloadservice\\saveloadserviceexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\saveloadservice\\isaveloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\saveloadservice\\isaveloadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\casinogames\\blackjackgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\casinogames\\blackjackgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\casinogames\\casinogamebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\casinogames\\casinogamebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\casinogames\\dicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\casinogames\\dicegame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\gameobject\\dice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\gameobject\\dice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\casino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\casino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\gameobject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\gameobject\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\gameobject\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\gameobject\\card.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\exceptions\\wrongdicenumberexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\exceptions\\wrongdicenumberexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|d:\\\u043F\u0440\u043E\u0435\u043A\u0442\u044B\\casinogame\\casinogame\\casinogame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{233A5CC2-4A74-4579-820E-8DE5117B9E31}|CasinoGame\\CasinoGame.csproj|solutionrelative:casinogame\\casinogame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IGame.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\IGame.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\SaveLoadService\\IGame.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\IGame.cs",
+              "RelativeToolTip": "CasinoGame\\SaveLoadService\\IGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:22:57.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaveLoadServiceException.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\SaveLoadServiceException.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\SaveLoadService\\SaveLoadServiceException.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\SaveLoadServiceException.cs",
+              "RelativeToolTip": "CasinoGame\\SaveLoadService\\SaveLoadServiceException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:19:24.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DiceGame.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\DiceGame.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\CasinoGames\\DiceGame.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\DiceGame.cs",
+              "RelativeToolTip": "CasinoGame\\CasinoGames\\DiceGame.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T03:27:16.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Casino.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Casino.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\Casino.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Casino.cs",
+              "RelativeToolTip": "CasinoGame\\Casino.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAwwAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:26:59.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Player.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\GameObject\\Player.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Player.cs",
+              "RelativeToolTip": "CasinoGame\\GameObject\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:55:56.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISaveLoadService.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\ISaveLoadService.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\SaveLoadService\\ISaveLoadService.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\ISaveLoadService.cs",
+              "RelativeToolTip": "CasinoGame\\SaveLoadService\\ISaveLoadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:49:50.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileSystemSaveLoadService.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\FileSystemSaveLoadService.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\SaveLoadService\\FileSystemSaveLoadService.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\SaveLoadService\\FileSystemSaveLoadService.cs",
+              "RelativeToolTip": "CasinoGame\\SaveLoadService\\FileSystemSaveLoadService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:49:38.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BlackJackGame.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\BlackJackGame.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\CasinoGames\\BlackJackGame.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\BlackJackGame.cs",
+              "RelativeToolTip": "CasinoGame\\CasinoGames\\BlackJackGame.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T16:28:28.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CasinoGameBase.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\CasinoGameBase.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\CasinoGames\\CasinoGameBase.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGames\\CasinoGameBase.cs",
+              "RelativeToolTip": "CasinoGame\\CasinoGames\\CasinoGameBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T02:07:00.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Program.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\Program.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Program.cs",
+              "RelativeToolTip": "CasinoGame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:30:32.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dice.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Dice.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\GameObject\\Dice.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Dice.cs",
+              "RelativeToolTip": "CasinoGame\\GameObject\\Dice.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:34:35.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Card.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Card.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\GameObject\\Card.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\GameObject\\Card.cs",
+              "RelativeToolTip": "CasinoGame\\GameObject\\Card.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:31:42.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WrongDiceNumberException.cs",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Exceptions\\WrongDiceNumberException.cs",
+              "RelativeDocumentMoniker": "CasinoGame\\Exceptions\\WrongDiceNumberException.cs",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\Exceptions\\WrongDiceNumberException.cs",
+              "RelativeToolTip": "CasinoGame\\Exceptions\\WrongDiceNumberException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T17:34:09.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CasinoGame.csproj",
+              "DocumentMoniker": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGame.csproj",
+              "RelativeDocumentMoniker": "CasinoGame\\CasinoGame.csproj",
+              "ToolTip": "D:\\\u041F\u0440\u043E\u0435\u043A\u0442\u044B\\CasinoGame\\CasinoGame\\CasinoGame.csproj",
+              "RelativeToolTip": "CasinoGame\\CasinoGame.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T02:08:25.146Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
